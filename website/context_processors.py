@@ -1,5 +1,6 @@
-from logo.models import CollegeLogo
-from website.models import InformationPage, SiteSettings
+
+from website.models import CollegeLogo, InformationPage, SiteSettings
+
 
 def college_logo(request):
     return {
