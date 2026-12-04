@@ -120,12 +120,12 @@
 
                     <p>
                         <span>{% if site_language == "hi" %}फ़ोन:{% else %}Phone:{% endif %}</span><br>
-                        {% if site_settings.phone %}{{ site_settings.phone }}{% else %}{% if site_language == "hi" %}जानकारी के लिए कॉलेज से संपर्क करें{% else %}Contact the college office for details{% endif %}{% endif %}
+                        {% if site_settings.phone %}{{ site_settings.phone }}{% else %}{% if site_language == "hi" %}जानकारी के लिए कॉलेज से संपर्क करें{% else %} 97123 98765{% endif %}{% endif %}
                     </p>
 
                     <p>
                         <span>{% if site_language == "hi" %}ईमेल:{% else %}Email:{% endif %}</span><br>
-                        {% if site_settings.public_email %}{{ site_settings.public_email }}{% else %}{% if site_language == "hi" %}जानकारी के लिए कॉलेज से संपर्क करें{% else %}Contact the college office for details{% endif %}{% endif %}
+                        {% if site_settings.public_email %}{{ site_settings.public_email }}{% else %}{% if site_language == "hi" %}जानकारी के लिए कॉलेज से संपर्क करें{% else %} hhintercollege@gmail.com{% endif %}{% endif %}
                     </p>
 
                 </div>
